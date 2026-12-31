@@ -13,3 +13,8 @@
 - Auth and all profile data are localStorage-only demo implementations — there is no backend.
 - The coach chat goes through the `CoachAdapter` interface (`src/lib/coach/adapter.ts`);
   the mock implementation is the only one for now.
+
+## Project wiki
+This repo has an LLM-maintained wiki in `wiki/`. Start every session by reading `wiki/index.md`, then only the pages you need.
+After changing code, update the affected wiki pages and `wiki/index.md`, and append a dated entry to `wiki/log.md` (`## [YYYY-MM-DD] ingest | <what changed>`).
+Never put secrets in the wiki.
